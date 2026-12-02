@@ -66,7 +66,7 @@ function header(t) {
 @keyframes fade{from{opacity:0;transform:translateY(8px)}}
 @keyframes draw{from{stroke-dashoffset:${W}}}`;
 
-  return svg(t, 500, "Tom Legg. Tech lead, product builder and pilot.", `
+  return svg(t, 500, "Tom Legg. Tech lead and product builder.", `
 <defs>
   <clipPath id="l1"><rect x="0" y="70" width="${W}" height="168"/></clipPath>
   <clipPath id="l2"><rect x="0" y="238" width="${W}" height="168"/></clipPath>
@@ -81,8 +81,8 @@ function header(t) {
 <g clip-path="url(#l2)"><text class="d name outline rise" x="-12" y="400" style="animation-delay:.12s">LEGG</text></g>
 <g class="fade" style="animation-delay:.7s">
   <text class="m" x="${W}" y="300" text-anchor="end" style="fill:${t.accent}">MANCHESTER, UK</text>
-  <text class="d" x="${W}" y="356" text-anchor="end" font-size="38" font-weight="400">Tech lead, product builder</text>
-  <text class="d" x="${W}" y="400" text-anchor="end" font-size="38" font-weight="400">and pilot.</text>
+  <text class="d" x="${W}" y="356" text-anchor="end" font-size="38" font-weight="400">Tech lead and</text>
+  <text class="d" x="${W}" y="400" text-anchor="end" font-size="38" font-weight="400">product builder.</text>
 </g>
 <line class="rule draw" x1="0" y1="440" x2="${W}" y2="440" style="animation-delay:.2s"/>
 <g class="fade" style="animation-delay:.9s">
