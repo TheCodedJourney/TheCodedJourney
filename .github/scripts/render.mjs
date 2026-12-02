@@ -74,13 +74,13 @@ function header(t) {
 <g class="fade" style="animation-delay:.5s">
   <circle cx="6" cy="34" r="5" fill="${t.accent}"/>
   <text class="m" x="22" y="40">${caps(USER)}</text>
-  <text class="m" x="${W}" y="40" text-anchor="end">EGCB  53°28′N  002°23′W</text>
+  <text class="m" x="${W}" y="40" text-anchor="end">MANCHESTER, UK</text>
 </g>
 <line class="rule draw" x1="0" y1="64" x2="${W}" y2="64"/>
 <g clip-path="url(#l1)"><text class="d name rise" x="-6" y="232">TOM</text></g>
 <g clip-path="url(#l2)"><text class="d name outline rise" x="-12" y="400" style="animation-delay:.12s">LEGG</text></g>
 <g class="fade" style="animation-delay:.7s">
-  <text class="m" x="${W}" y="300" text-anchor="end" style="fill:${t.accent}">MANCHESTER, UK</text>
+  <text class="m" x="${W}" y="300" text-anchor="end" style="fill:${t.accent}">NOW AT COUNTER</text>
   <text class="d" x="${W}" y="356" text-anchor="end" font-size="38" font-weight="400">Tech lead and</text>
   <text class="d" x="${W}" y="400" text-anchor="end" font-size="38" font-weight="400">product builder.</text>
 </g>
@@ -88,7 +88,7 @@ function header(t) {
 <g class="fade" style="animation-delay:.9s">
   <text class="m" x="0" y="476">01  ENGINEERING</text>
   <text class="m" x="260" y="476">02  PRODUCTS</text>
-  <text class="m" x="480" y="476">03  FLYING</text>
+  <text class="m" x="480" y="476">03  WRITING</text>
   <text class="m" x="${W}" y="476" text-anchor="end">TOMLEGG.COM</text>
 </g>`, css);
 }
