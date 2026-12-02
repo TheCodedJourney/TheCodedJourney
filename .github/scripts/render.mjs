@@ -151,9 +151,11 @@ async function fetchStats() {
   }
   const total = [...bytes.values()].reduce((a, b) => a + b, 0);
   const sorted = [...bytes].sort((a, b) => b[1] - a[1]);
-  const languages = sorted.slice(0, 4).map(([name, size]) => ({ name, share: size / total }));
-  const rest = sorted.slice(4).reduce((a, [, size]) => a + size, 0);
-  if (rest > 0) languages.push({ name: "Other", share: rest / total });
+  // Anything that would round to 0% goes into "Other" rather than getting its own entry.
+  const shown = sorted.slice(0, 4).filter(([, size]) => Math.round((size / total) * 100) >= 1);
+  const languages = shown.map(([name, size]) => ({ name, share: size / total }));
+  const rest = sorted.slice(shown.length).reduce((a, [, size]) => a + size, 0);
+  if (Math.round((rest / total) * 100) >= 1) languages.push({ name: "Other", share: rest / total });
 
   return {
     total: totalContributions,
