@@ -50,8 +50,9 @@ My site and logbook. Write-ups on engineering, the things I build and learning t
 ### Latest writing
 
 <!-- writing:start -->
+- **[Building BondAtlas: where the Premium Bond prizes go](https://www.tomlegg.com/writing/building-bondatlas/)**<br><sub>15 Dec 2026 · Building</sub>
 - **[Back solo: my first flight on the MiniMed 780G](https://www.tomlegg.com/writing/back-solo-minimed-780g/)**<br><sub>29 Nov 2026 · Flying</sub>
-- **[First solo](https://www.tomlegg.com/writing/first-solo/)**<br><sub>12 Dec 2025 · Flying</sub>
+- **[Barton to Caernarfon: my first flight as P1 in G-GHST](https://www.tomlegg.com/writing/barton-to-caernarfon/)**<br><sub>17 Oct 2026 · Flying</sub>
 <!-- writing:end -->
 
 <sub>[Everything else on tomlegg.com](https://www.tomlegg.com/writing/)</sub>
